@@ -1,0 +1,7 @@
+millgram.db
+millgram_backup/
+server_backup.py
+__pycache__/
+*.pyc
+.env
+
